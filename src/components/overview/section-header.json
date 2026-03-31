@@ -1,0 +1,15 @@
+{
+  "collectionName": "components_overview_section_headers",
+  "info": {
+    "displayName": "Section Header",
+    "icon": "heading",
+    "description": "A section title to separate groups of content"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    }
+  }
+}

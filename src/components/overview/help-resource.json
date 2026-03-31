@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_overview_help_resources",
+  "info": {
+    "displayName": "Help Resource",
+    "icon": "question-circle",
+    "description": "Help resource card with avatar and link"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "avatar": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false
+    },
+    "link": {
+      "type": "string"
+    },
+    "targeting": {
+      "type": "component",
+      "repeatable": false,
+      "component": "overview.card-targeting"
+    }
+  }
+}

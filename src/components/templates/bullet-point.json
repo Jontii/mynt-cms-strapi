@@ -1,0 +1,19 @@
+{
+  "collectionName": "components_templates_bullet_points",
+  "info": {
+    "displayName": "Bullet Point",
+    "icon": "check",
+    "description": "A feature bullet point with optional highlight"
+  },
+  "options": {},
+  "attributes": {
+    "text": {
+      "type": "string",
+      "required": true
+    },
+    "highlighted": {
+      "type": "boolean",
+      "default": true
+    }
+  }
+}

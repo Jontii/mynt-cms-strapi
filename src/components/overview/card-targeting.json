@@ -1,0 +1,79 @@
+{
+  "collectionName": "components_overview_card_targetings",
+  "info": {
+    "displayName": "Card Targeting",
+    "icon": "filter",
+    "description": "Targeting configuration for card visibility based on brand, price plan, and role"
+  },
+  "options": {},
+  "attributes": {
+    "brandKleer": {
+      "type": "boolean",
+      "default": false
+    },
+    "brandETasku": {
+      "type": "boolean",
+      "default": false
+    },
+    "brandMynt": {
+      "type": "boolean",
+      "default": false
+    },
+    "brandOne2Pay": {
+      "type": "boolean",
+      "default": false
+    },
+    "brandNordea": {
+      "type": "boolean",
+      "default": false
+    },
+    "brandAmpr": {
+      "type": "boolean",
+      "default": false
+    },
+    "planExternal": {
+      "type": "boolean",
+      "default": false
+    },
+    "planEssential2026MyntSe": {
+      "type": "boolean",
+      "default": false
+    },
+    "planEssential2026MyntFi": {
+      "type": "boolean",
+      "default": false
+    },
+    "planEssential2026MyntSeTier1": {
+      "type": "boolean",
+      "default": false
+    },
+    "planEssential2026MyntSeTier2": {
+      "type": "boolean",
+      "default": false
+    },
+    "planPremium2026MyntSe": {
+      "type": "boolean",
+      "default": false
+    },
+    "planPremium2026MyntFi": {
+      "type": "boolean",
+      "default": false
+    },
+    "planPremium2026MyntSeTiered": {
+      "type": "boolean",
+      "default": false
+    },
+    "roleAdmin": {
+      "type": "boolean",
+      "default": false
+    },
+    "roleAccountant": {
+      "type": "boolean",
+      "default": false
+    },
+    "roleCardHolder": {
+      "type": "boolean",
+      "default": false
+    }
+  }
+}

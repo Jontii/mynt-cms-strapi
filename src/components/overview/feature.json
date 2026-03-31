@@ -1,0 +1,55 @@
+{
+  "collectionName": "components_overview_features",
+  "info": {
+    "displayName": "Feature",
+    "icon": "star",
+    "description": "Feature card with badge, modal content, and targeting"
+  },
+  "options": {},
+  "attributes": {
+    "badgeType": {
+      "type": "enumeration",
+      "enum": ["new", "premium"],
+      "required": true
+    },
+    "badgeText": {
+      "type": "string"
+    },
+    "title": {
+      "type": "string",
+      "required": true
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "image": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false
+    },
+    "route": {
+      "type": "enumeration",
+      "enum": ["APPROVAL_POLICY", "PER_DIEM", "MILEAGE", "OUTLAY"]
+    },
+    "modalTitle": {
+      "type": "string"
+    },
+    "modalDescription": {
+      "type": "blocks"
+    },
+    "modalVideoUrl": {
+      "type": "string"
+    },
+    "modalImage": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false
+    },
+    "targeting": {
+      "type": "component",
+      "repeatable": false,
+      "component": "overview.card-targeting"
+    }
+  }
+}

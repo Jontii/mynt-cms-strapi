@@ -1,0 +1,32 @@
+{
+  "collectionName": "components_overview_resources",
+  "info": {
+    "displayName": "Resource",
+    "icon": "link",
+    "description": "Resource card with image and link"
+  },
+  "options": {},
+  "attributes": {
+    "title": {
+      "type": "string"
+    },
+    "description": {
+      "type": "blocks",
+      "required": true
+    },
+    "image": {
+      "allowedTypes": ["images"],
+      "type": "media",
+      "multiple": false,
+      "required": true
+    },
+    "link": {
+      "type": "string"
+    },
+    "targeting": {
+      "type": "component",
+      "repeatable": false,
+      "component": "overview.card-targeting"
+    }
+  }
+}

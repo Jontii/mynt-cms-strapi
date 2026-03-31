@@ -1,0 +1,49 @@
+{
+  "kind": "collectionType",
+  "collectionName": "templates",
+  "info": {
+    "singularName": "template",
+    "pluralName": "templates",
+    "displayName": "Template",
+    "description": "Pricing tier bullets per plan"
+  },
+  "options": {
+    "draftAndPublish": true
+  },
+  "pluginOptions": {
+    "i18n": {
+      "localized": true
+    }
+  },
+  "attributes": {
+    "plan": {
+      "type": "enumeration",
+      "enum": [
+        "EXTERNAL",
+        "ESSENTIAL_2026_MYNT_SE",
+        "ESSENTIAL_2026_MYNT_FI",
+        "ESSENTIAL_2026_MYNT_SE_TIER_1",
+        "ESSENTIAL_2026_MYNT_SE_TIER_2",
+        "PREMIUM_2026_MYNT_SE",
+        "PREMIUM_2026_MYNT_FI",
+        "PREMIUM_2026_MYNT_SE_TIERED"
+      ],
+      "required": true,
+      "pluginOptions": {
+        "i18n": {
+          "localized": false
+        }
+      }
+    },
+    "bullets": {
+      "type": "component",
+      "repeatable": true,
+      "component": "templates.bullet-point",
+      "pluginOptions": {
+        "i18n": {
+          "localized": true
+        }
+      }
+    }
+  }
+}
